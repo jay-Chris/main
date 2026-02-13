@@ -1,0 +1,9 @@
+{
+  "scripts": {
+    "dev": "npm --prefix todo run dev"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "react-router-dom": "^7.12.0"
+  }
+}
